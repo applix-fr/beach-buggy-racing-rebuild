@@ -60,4 +60,4 @@ Reverse-engineered from `lib/arm64-v8a/libmain.so` via REA/Ghidra. Strings below
 
 ## Evidence index
 - All strings extracted from `lib/arm64-v8a/libmain.so` rodata via `rea search ... --kind strings`. Full list: `STRINGS.md`.
-- Function-level pseudocode not yet retrieved; next step: decompile candidates by xref from these strings.
+- Function-level pseudocode not yet retrieved: Ghidra xrefs from string addresses returned empty in this environment, so candidate functions cannot be auto-traced. Next: open the binary in Ghidra GUI and trace references manually, or run decompile-all and grep pseudocode for these strings.
