@@ -1,0 +1,312 @@
+## camera (45 strings)
+
+- `18VuTestCameraEntity`
+- `22VuFrontEndCameraEntity`
+- `24VuCarCameraRayTestResult`
+- `26VuCameraTiltSettingsEntity`
+- `27VuActiveCameraTriggerEntity`
+- `28VuCinematicIntroCameraEntity`
+- `39VuSetFrontEndCameraTransitionTimeEntity`
+- `9VuMethod0I18VuTestCameraEntityvE`
+- `9VuMethod0I22VuFrontEndCameraEntityvE`
+- `9VuMethod1I16VuFrontEndCameravRK8VuParamsE`
+- `9VuMethod1I16VuFrontEndCameravfE`
+- `9VuMethod1I18VuTestCameraEntityvRK20Vu3dLayoutDrawParamsE`
+- `9VuMethod1I18VuTestCameraEntityvfE`
+- `9VuMethod1I22VuFrontEndCameraEntity8VuRetValRK8VuParamsE`
+- `9VuMethod1I22VuFrontEndCameraEntityvRK20Vu3dLayoutDrawParamsE`
+- `9VuMethod1I28VuCinematicIntroCameraEntity8VuRetValRK8VuParamsE`
+- `9VuMethod1I28VuCinematicIntroCameraEntityvRK20Vu3dLayoutDrawParamsE`
+- `9VuMethod1I28VuCinematicIntroCameraEntityvRK8VuParamsE`
+- `9VuMethod1I28VuCinematicIntroCameraEntityvfE`
+- `AccelerometerCameraDamping`
+- `ActiveCameraTrigger%d`
+- `Camera`
+- `Camera Far Plane`
+- `Camera Offset`
+- `Camera Shake`
+- `Camera Target`
+- `CameraFarDist`
+- `CameraNearDist`
+- `CameraTilt`
+- `DebugCamera`
+- `DebugCamera/Load`
+- `DebugCamera/Save`
+- `DebugCameraMoveX`
+- `DebugCameraMoveY`
+- `DebugCameraMoveZ`
+- `DebugCameraRotateX`
+- `DebugCameraRotateY`
+- `GamePadCameraTilt`
+- `OnCameraShake`
+- `OnSetFrontEndCamera`
+- `VuCameraTiltSettingsEntity`
+- `VuCinematicIntroCameraEntity`
+- `VuFrontEndCameraEntity`
+- `VuSetFrontEndCameraTransitionTimeEntity`
+- `VuTestCameraEntity`
+
+## checkpoint (3 strings)
+
+- `CheckPoint`
+- `CheckPoint Max Extents`
+- `CheckPoint Min Extents`
+
+## collision (76 strings)
+
+- `15VuAssetPropertyI20VuCollisionMeshAssetE`
+- `16btCollisionShape`
+- `16btCollisionWorld`
+- `17btCollisionObject`
+- `18VuCollisionManager`
+- `20VuCollisionMeshAsset`
+- `20btCollisionAlgorithm`
+- `21btCollisionDispatcher`
+- `23btCollisionPairCallback`
+- `24VuCollisionMaterialAsset`
+- `24btCollisionConfiguration`
+- `26btBoxBoxCollisionAlgorithm`
+- `27btContinuousConvexCollision`
+- `28btCompoundCollisionAlgorithm`
+- `30btActivatingCollisionAlgorithm`
+- `30btCollisionAlgorithmCreateFunc`
+- `31btConvexPlaneCollisionAlgorithm`
+- `31btDefaultCollisionConfiguration`
+- `32btSphereSphereCollisionAlgorithm`
+- `33btConvexConcaveCollisionAlgorithm`
+- `34btSphereTriangleCollisionAlgorithm`
+- `36btDiscreteCollisionDetectorInterface`
+- `9VuMethod1I18VuCollisionManagervfE`
+- `CarCollisionRadius`
+- `Collision Aabb`
+- `Collision Group`
+- `Collision Height`
+- `Collision Lighting`
+- `Collision Mesh Asset`
+- `Collision Offset`
+- `Collision Radius`
+- `Collision Size`
+- `Collision Type`
+- `CollisionBox`
+- `CollisionCylinderZ`
+- `CollisionFront`
+- `CollisionManager`
+- `CollisionOffset`
+- `CollisionRadius`
+- `CollisionRagdollThreshold`
+- `CollisionSphere`
+- `Corona Collision`
+- `GfxComposer/Draw Collision`
+- `N16btCollisionWorld17RayResultCallbackE`
+- `N16btCollisionWorld20ConvexResultCallbackE`
+- `N16btCollisionWorld24ClosestRayResultCallbackE`
+- `N16btCollisionWorld27ClosestConvexResultCallbackE`
+- `N26btBoxBoxCollisionAlgorithm10CreateFuncE`
+- `N27VuDynamicsDrawCollisionImpl17DebugDrawcallbackE`
+- `N28btCompoundCollisionAlgorithm10CreateFuncE`
+- `N28btCompoundCollisionAlgorithm17SwappedCreateFuncE`
+- `N31btConvexPlaneCollisionAlgorithm10CreateFuncE`
+- `N32btSphereSphereCollisionAlgorithm10CreateFuncE`
+- `N33btConvexConcaveCollisionAlgorithm10CreateFuncE`
+- `N33btConvexConcaveCollisionAlgorithm17SwappedCreateFuncE`
+- `N34btSphereTriangleCollisionAlgorithm10CreateFuncE`
+- `N36btDiscreteCollisionDetectorInterface6ResultE`
+- `SelfCollisionTime`
+- `VuCollisionMaterialAsset`
+- `VuCollisionMeshAsset`
+- `ZN16btCollisionWorld21rayTestSingleInternalERK11btTransformS2_PK24btCollisionObjectWrapperRNS_17RayResultCallbackEE15LocalInfoAdder2`
+- `ZN16btCollisionWorld21rayTestSingleInternalERK11btTransformS2_PK24btCollisionObjectWrapperRNS_17RayResultCallbackEE29BridgeTriangleRaycastCallback`
+- `ZN16btCollisionWorld21rayTestSingleInternalERK11btTransformS2_PK24btCollisionObjectWrapperRNS_17RayResultCallbackEE29BridgeTriangleRaycastCallback_0`
+- `ZN16btCollisionWorld21rayTestSingleInternalERK11btTransformS2_PK24btCollisionObjectWrapperRNS_17RayResultCallbackEE9RayTester`
+- `ZN16btCollisionWorld25objectQuerySingleInternalEPK13btConvexShapeRK11btTransformS5_PK24btCollisionObjectWrapperRNS_20ConvexResultCallbackEfE14LocalInfoAdder`
+- `ZN16btCollisionWorld25objectQuerySingleInternalEPK13btConvexShapeRK11btTransformS5_PK24btCollisionObjectWrapperRNS_20ConvexResultCallbackEfE32BridgeTriangleConvexcastCallback`
+- `ZN16btCollisionWorld25objectQuerySingleInternalEPK13btConvexShapeRK11btTransformS5_PK24btCollisionObjectWrapperRNS_20ConvexResultCallbackEfE32BridgeTriangleConvexcastCallback_0`
+- `ZN23btConvexConvexAlgorithm16processCollisionEPK24btCollisionObjectWrapperS2_RK16btDispatcherInfoP16btManifoldResultE13btDummyResult`
+- `ZN23btConvexConvexAlgorithm16processCollisionEPK24btCollisionObjectWrapperS2_RK16btDispatcherInfoP16btManifoldResultE21btWithoutMarginResult`
+- `ZN33btConvexConcaveCollisionAlgorithm21calculateTimeOfImpactEP17btCollisionObjectS1_RK16btDispatcherInfoP16btManifoldResultE31LocalTriangleSphereCastCallback`
+- `btCollisionObjectFloatData`
+- `btCollisionShapeData`
+- `dispatchAllCollisionPairs`
+- `event:/Collision/Impact/`
+- `event:/Collision/Scrape/`
+- `performDiscreteCollisionDetection`
+
+## lap (30 strings)
+
+- `17btOverlapCallback`
+- `21btNodeOverlapCallback`
+- `22btOverlappingPairCache`
+- `24VuOncePerLapFilterEntity`
+- `25btOverlappingPairCallback`
+- `28btHashedOverlappingPairCache`
+- `28btSortedOverlappingPairCache`
+- `9VuMethod1I24VuOncePerLapFilterEntity8VuRetValRK8VuParamsE`
+- `Best Lap Time`
+- `CURRENT_LAP`
+- `Collapsed`
+- `Different Lap Color`
+- `IsFirstLap`
+- `IsLastLap`
+- `Lap Denominator`
+- `Lap Numerator`
+- `Lap Time`
+- `LapChanged`
+- `LapCount`
+- `NPN, no overlap, use HTTP1.1`
+- `VuOncePerLapFilterEntity`
+- `ZN22btBvhTriangleMeshShape14performRaycastEP18btTriangleCallbackRK9btVector3S4_E21MyNodeOverlapCallback`
+- `ZN22btBvhTriangleMeshShape17performConvexcastEP18btTriangleCallbackRK9btVector3S4_S4_S4_E21MyNodeOverlapCallback`
+- `ZN28btHashedOverlappingPairCache19cleanProxyFromPairsEP17btBroadphaseProxyP12btDispatcherE17CleanPairCallback`
+- `ZN28btHashedOverlappingPairCache37removeOverlappingPairsContainingProxyEP17btBroadphaseProxyP12btDispatcherE18RemovePairCallback`
+- `ZN28btSortedOverlappingPairCache19cleanProxyFromPairsEP17btBroadphaseProxyP12btDispatcherE17CleanPairCallback`
+- `ZN28btSortedOverlappingPairCache37removeOverlappingPairsContainingProxyEP17btBroadphaseProxyP12btDispatcherE18RemovePairCallback`
+- `ZNK22btBvhTriangleMeshShape19processAllTrianglesEP18btTriangleCallbackRK9btVector3S4_E21MyNodeOverlapCallback`
+- `calculateOverlappingPairs`
+- `partially overlapping buffers`
+
+## physics (3 strings)
+
+- `If you can reproduce this, please email bugs@continuousphysics.com
+`
+- `PhysicsDamping`
+- `PhysicsDuration`
+
+## player (16 strings)
+
+- `2 Player`
+- `20VuPlayerResultEntity`
+- `3 Player`
+- `4 Player`
+- `9VuMethod1I20VuPlayerResultEntity8VuRetValRK8VuParamsE`
+- `Common_Player`
+- `Content-Disposition: form-data; name="form_api[playerName]"
+`
+- `Player Count`
+- `Player Count Max`
+- `Player Count Min`
+- `Required Player Count`
+- `Single Player`
+- `SinglePlayerEvent`
+- `VuPlayerResultEntity`
+- `player_set_not_under_age`
+- `player_set_under_age`
+
+## powerup (81 strings)
+
+- `15VuPowerUpEntity`
+- `16VuPowerUpManager`
+- `19VuFakePowerUpEntity`
+- `19VuPowerUpGameEntity`
+- `19VuPowerUpListEntity`
+- `20VuPowerUpImageEntity`
+- `21VuTutorialPowerUpGame`
+- `22VuAiBehaviorUsePowerUp`
+- `22VuFakePowerUpRigidBody`
+- `22VuHUDPowerUpSlotEntity`
+- `23VuAiBehaviorPowerUpSeek`
+- `23VuPurchasePowerUpEntity`
+- `24VuAiBehaviorPowerUpThrow`
+- `25VuAiBehaviorPowerUpGlobal`
+- `25VuAiBehaviorPowerUpShield`
+- `26VuAiBehaviorPowerUpDropped`
+- `27VuAiBehaviorPowerUpLongShot`
+- `28VuAiBehaviorPowerUpToughness`
+- `31VuMobileControllerPowerUpEntity`
+- `9VuMethod0I21VuTutorialPowerUpGamevE`
+- `9VuMethod1I15VuPowerUpEntityvRK15VuGfxDrawParamsE`
+- `9VuMethod1I15VuPowerUpEntityvRK20Vu3dLayoutDrawParamsE`
+- `9VuMethod1I15VuPowerUpEntityvfE`
+- `9VuMethod1I19VuFakePowerUpEntityvRK15VuGfxDrawParamsE`
+- `9VuMethod1I19VuFakePowerUpEntityvfE`
+- `9VuMethod1I19VuPowerUpGameEntity8VuRetValRK8VuParamsE`
+- `9VuMethod1I19VuPowerUpGameEntityvRK8VuParamsE`
+- `9VuMethod1I19VuPowerUpListEntity8VuRetValRK8VuParamsE`
+- `9VuMethod1I19VuPowerUpListEntityvRK8VuParamsE`
+- `9VuMethod1I19VuPowerUpListEntityvbE`
+- `9VuMethod1I21VuTutorialPowerUpGamevRK8VuParamsE`
+- `9VuMethod1I21VuTutorialPowerUpGamevfE`
+- `9VuMethod1I22VuHUDPowerUpSlotEntityvRK8VuParamsE`
+- `9VuMethod1I22VuHUDPowerUpSlotEntityvbE`
+- `9VuMethod1I23VuPurchasePowerUpEntity8VuRetValRK8VuParamsE`
+- `BossPowerUpFrequency`
+- `BoughtPowerUp`
+- `HUDs/TutorialPowerUpGameHUD`
+- `HUDs/TutorialPowerUpIntroHUD`
+- `HUDs/TutorialPowerUpPostGameHUD`
+- `HUDs/TutorialPowerUpPreGameHUD`
+- `NumPowerUpsBought`
+- `OnCastPowerUpState`
+- `OwnedPowerUps`
+- `PowerUp`
+- `PowerUpCharges`
+- `PowerUpDB`
+- `PowerUpDesc_%s`
+- `PowerUpDropped`
+- `PowerUpGame`
+- `PowerUpGame_Reward_Text_%s`
+- `PowerUpGlobal`
+- `PowerUpLongShot`
+- `PowerUpSeek`
+- `PowerUpShield`
+- `PowerUpSlotCount`
+- `PowerUpThrow`
+- `PowerUpToughness`
+- `PowerUpWeights`
+- `PowerUp_`
+- `PowerUp_%s`
+- `PowerUps`
+- `PowerUpsOwned`
+- `PowerupGame/`
+- `PowerupGame/CoinsA`
+- `PowerupGame/CoinsB`
+- `PowerupGame/GreaseMonkey`
+- `SelectedPowerUp`
+- `TutorialPowerUp`
+- `TutorialPowerUpEvent`
+- `UI/Powerup/`
+- `UsePowerUp`
+- `VuFakePowerUpEntity`
+- `VuHUDPowerUpSlotEntity`
+- `VuMobileControllerPowerUpEntity`
+- `VuPowerUpEntity`
+- `VuPowerUpGameEntity`
+- `VuPowerUpImageEntity`
+- `VuPowerUpListEntity`
+- `VuPurchasePowerUpEntity`
+- `VuTutorialPowerUpGame`
+
+## score (33 strings)
+
+- `21VuHUDScorePopupEntity`
+- `9VuMethod1I21VuHUDScorePopupEntityvRK8VuParamsE`
+- `9VuMethod1I27VuHUDScoreThermometerEntityvRK8VuParamsE`
+- `9VuMethod1I27VuHUDScoreThermometerEntityvbE`
+- `?27VuHUDScoreThermometerEntity`
+- `BestDemolitionDerbyScore`
+- `BestFollowLeaderScore`
+- `BestShootingGalleryScore`
+- `Common_MissingScore`
+- `DerbyScore`
+- `FollowScore`
+- `GalleryScore`
+- `Score`
+- `Score Clip`
+- `Score Enabled`
+- `Score Font`
+- `Score Horizontal Alignment`
+- `Score Rect`
+- `Score ShrinkToFit`
+- `Score Vertical Alignment`
+- `Score Wordbreak`
+- `ScoreBoing`
+- `ScoreClip`
+- `ScoreFont`
+- `ScoreHorizontal Alignment`
+- `ScoreRect`
+- `ScoreShrinkToFit`
+- `ScoreVertical Alignment`
+- `ScoreWordbreak`
+- `Show Score`
+- `VuHUDScorePopupEntity`
+- `VuHUDScoreThermometerEntity`
+- `submitScore`
